@@ -1,0 +1,205 @@
+{
+  "coefficients": {
+    "name": "multivariateLinearRegression",
+    "weights": [
+      [
+        3.699750609120912
+      ],
+      [
+        12.650088515981182
+      ],
+      [
+        8.200618401446107
+      ],
+      [
+        -0.49068034634622393
+      ],
+      [
+        16.63568343119421
+      ],
+      [
+        -8.69854237067274
+      ],
+      [
+        16.62432445124445
+      ],
+      [
+        12.478963079410264
+      ],
+      [
+        3.8514191677560703
+      ],
+      [
+        8.402829518206062
+      ],
+      [
+        -4.579560761982805
+      ],
+      [
+        -4.781057213910628
+      ],
+      [
+        5.080474356322213
+      ],
+      [
+        1.1973369368107996
+      ],
+      [
+        -0.2544795497094592
+      ],
+      [
+        -44.557820665678534
+      ],
+      [
+        31.996918240723403
+      ]
+    ],
+    "inputs": 16,
+    "outputs": 1,
+    "intercept": true,
+    "summary": {
+      "regressionStatistics": {
+        "standardError": 4.7434557820617265,
+        "observations": 1
+      },
+      "variables": [
+        {
+          "label": "X Variable 1",
+          "coefficients": [
+            3.699750609120912
+          ],
+          "standardError": 513088.0020820967,
+          "tStat": 0.0000072107525299898416
+        },
+        {
+          "label": "X Variable 2",
+          "coefficients": [
+            12.650088515981182
+          ],
+          "standardError": 513088.00208207767,
+          "tStat": 0.000024654812555834373
+        },
+        {
+          "label": "X Variable 3",
+          "coefficients": [
+            8.200618401446107
+          ],
+          "standardError": 513088.0020822078,
+          "tStat": 0.00001598286915337418
+        },
+        {
+          "label": "X Variable 4",
+          "coefficients": [
+            -0.49068034634622393
+          ],
+          "standardError": 513088.0020821181,
+          "tStat": -9.563278508852992e-7
+        },
+        {
+          "label": "X Variable 5",
+          "coefficients": [
+            16.63568343119421
+          ],
+          "standardError": 513088.0020822165,
+          "tStat": 0.00003242267089404389
+        },
+        {
+          "label": "X Variable 6",
+          "coefficients": [
+            -8.69854237067274
+          ],
+          "standardError": 513088.0020821757,
+          "tStat": -0.000016953314705027132
+        },
+        {
+          "label": "X Variable 7",
+          "coefficients": [
+            16.62432445124445
+          ],
+          "standardError": 14401599.87683666,
+          "tStat": 0.0000011543387257955133
+        },
+        {
+          "label": "X Variable 8",
+          "coefficients": [
+            12.478963079410264
+          ],
+          "standardError": 14401599.876836661,
+          "tStat": 8.664983881048702e-7
+        },
+        {
+          "label": "X Variable 9",
+          "coefficients": [
+            3.8514191677560703
+          ],
+          "standardError": 14401599.876836669,
+          "tStat": 2.6742995227569397e-7
+        },
+        {
+          "label": "X Variable 10",
+          "coefficients": [
+            8.402829518206062
+          ],
+          "standardError": 14401599.876836661,
+          "tStat": 5.834650031987806e-7
+        },
+        {
+          "label": "X Variable 11",
+          "coefficients": [
+            -4.579560761982805
+          ],
+          "standardError": 14401599.876836656,
+          "tStat": -3.1798972344374807e-7
+        },
+        {
+          "label": "X Variable 12",
+          "coefficients": [
+            -4.781057213910628
+          ],
+          "standardError": 14401599.876836665,
+          "tStat": -3.3198097814121435e-7
+        },
+        {
+          "label": "X Variable 13",
+          "coefficients": [
+            5.080474356322213
+          ],
+          "standardError": 0.07522790372393123,
+          "tStat": 67.53444007912759
+        },
+        {
+          "label": "X Variable 14",
+          "coefficients": [
+            1.1973369368107996
+          ],
+          "standardError": 0.024696287761102564,
+          "tStat": 48.48246620678931
+        },
+        {
+          "label": "X Variable 15",
+          "coefficients": [
+            -0.2544795497094592
+          ],
+          "standardError": 0.012223089461149706,
+          "tStat": -20.819576795073445
+        },
+        {
+          "label": "X Variable 16",
+          "coefficients": [
+            -44.557820665678534
+          ],
+          "standardError": 0.2677652335660787,
+          "tStat": -166.40629581466044
+        },
+        {
+          "label": "Intercept",
+          "coefficients": [
+            31.996918240723403
+          ],
+          "standardError": 10468571.022313496,
+          "tStat": 0.000003056474295538787
+        }
+      ]
+    }
+  }
+}
